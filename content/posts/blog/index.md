@@ -18,6 +18,24 @@ aliases: ["/timeline/"]
 
 ### 2026-11
 
+#### 2026-11-29
+😭 活过来了，给自己定一个 2026.11.29 ~ 2027.06.30 的大目标。   
+「不恋爱，不暧昧，不瞎聊。」   
+「纯过日子。」    
+「我活着玩，别压力我。」     
+
+![527b4333cb75d04bacf02a66d82ac53c.jpg](https://oweqian.oss-cn-hangzhou.aliyuncs.com/notes/2026/11/2026-11-29-405a3e44-b47b-41ad-bdc3-22a83d58a04a-95f79ff19fcee89eb8c17233f4085db588855209804b0fb7d4b9dae9deb86042.jpg)
+
+#### 2026-11-28
+😭 爸爸是超人。   
+
+![b27af081e0bd4c8085e9a5943e183f04.jpg](https://oweqian.oss-cn-hangzhou.aliyuncs.com/notes/2026/11/2026-11-28-bdcd45a9-2789-4763-9ff8-cfbd0cccae7b-7c1e92fd18c096a46f53a9b6dfb6b675bebc10a1a72552a0974592bfb69bcabd.jpg)
+
+#### 2026-11-27
+😔 在魔都找错店了，不好喝。     
+
+![705f2eacebf60d5bc1d87541f3d60e05.jpg](https://oweqian.oss-cn-hangzhou.aliyuncs.com/notes/2026/11/2026-11-27-72d968a1-41c3-436d-93a4-413b71cfdecb-c81b0c22a495041f03f2ff475a155be88bc000cfc4106f4194c582fcac6b099a.jpg)
+
 #### 2026-11-26
 😏 哎嘿嘿，一份《领域大模型工作原理.pptx》PPT + 一篇《关于多智能体系统，你需要了解的一切》文章，我又进步了。
 
