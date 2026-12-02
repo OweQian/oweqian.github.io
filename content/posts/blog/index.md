@@ -16,6 +16,10 @@ aliases: ["/timeline/"]
 
 ## 2026
 
+### 2026-12
+#### 2026-12-01
+🤔 今年的十二月会有什么奇迹呢？   
+<iframe width="100%" height="560" src="https://www.youtube.com/embed/jZjoebuUM_w?si=hGuSmYI4zTPiN74G" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ### 2026-11
 
 #### 2026-11-30
