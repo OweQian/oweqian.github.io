@@ -17,6 +17,21 @@ aliases: ["/timeline/"]
 ## 2026
 
 ### 2026-12
+#### 2026-12-04
+🤔 等我什么时候能搞单边 3 个黑片深蹲，我就横着走。   
+
+![222f3b0507dbf545fa1b3dfbf93965c6.jpg](https://oweqian.oss-cn-hangzhou.aliyuncs.com/notes/2026/12/2026-12-04-7f305f8d-073a-4546-ac1a-6fd3e5b9a4f5-e693e299ae55de381cd0fd4110103ade87a1ffe21f70492736a86f35bfe98407.jpg)
+
+#### 2026-12-03
+🤔 有人为我的 ipad 发声吗？   
+
+![72ca4a0cc4fee7f98f7a5f125c10055d.jpg](https://oweqian.oss-cn-hangzhou.aliyuncs.com/notes/2026/12/2026-12-03-9788a0da-4a5a-4958-a349-f3d73957f4fe-1c531e30e80e12eadb051b1fcd0d7355d70e8793624feaea4601ef803aeefc94.jpg)
+
+#### 2026-12-02
+😞 不好玩。   
+
+![0bd07cff93b8c8a4547d23dd11bbdcdc.jpg](https://oweqian.oss-cn-hangzhou.aliyuncs.com/notes/2026/12/2026-12-02-b1d586ff-20d1-4910-9ce9-3fd0bcfedc50-52384a1639c148c1beef908a912cb73280ffc8f823d05ae1b1a6c142a5ac3b83.jpg)
+
 #### 2026-12-01
 🤔 今年的十二月会有什么奇迹呢？   
 <iframe width="100%" height="560" src="https://www.youtube.com/embed/jZjoebuUM_w?si=hGuSmYI4zTPiN74G" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
