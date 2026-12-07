@@ -17,14 +17,17 @@ aliases: ["/timeline/"]
 ## 2026
 
 ### 2026-12
+#### 2026-12-06
+最具代表性的出道曲...感受到一股莫名的力量 💪🏻...      
+<iframe width="100%" height="560" src="https://www.youtube.com/embed/0k2Zzkw_-0I?si=B07KNvP345GKUnAk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 #### 2026-12-05
 🤔 2026 年的最后一个月，给自己定几个小目标：     
 1、"一个自主智能体团队的诞生"      
 2、读完英文原版 《小王子》      
 3、游泳 16000 米（蛙泳 + 自由泳打腿练习）      
 4、BODYPUMP 12次       
-6、读完 《一只特立独行的猪》     
-7、豆瓣电影 TOP250 重刷：     
+5、读完 《一只特立独行的猪》     
+6、豆瓣电影 TOP250 重刷：     
 * 《楚门的世界》  
 * 《辛德勒的名单》   
 * 《忠犬八公的故事》   
@@ -36,8 +39,8 @@ aliases: ["/timeline/"]
 * 《无间道》   
 * 《控方证人》      
 
-8、读一半《毛泽东选集一》       
-9、体重降到 51kg    
+7、读一半《毛泽东选集一》       
+8、体重降到 51kg    
 #### 2026-12-04
 🤔 等我什么时候能搞单边 3 个黑片深蹲，我就横着走。   
 
