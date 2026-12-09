@@ -17,6 +17,20 @@ aliases: ["/timeline/"]
 ## 2026
 
 ### 2026-12
+#### 2026-12-09
+😞 天才程序员陨落。
+
+![Screenshot 2026-12-09 at 1.49.46 AM.png](https://oweqian.oss-cn-hangzhou.aliyuncs.com/notes/2026/12/2026-12-09-1fb14d37-6c64-4eb0-b6c1-40d81e2a21a0-258e2ed08dbec4ad05ec1578cc3d6f525747a9c5373f37ebd7cdc6a248dc3dd2.png)
+#### 2026-12-08
+《有关克隆人》--- 王小波   
+> 我说过，对克隆人这件事我不准备做任何评论。但我知道，人们为这样一种念头苦恼着：假如未来的人是从试管和暖箱里造出来的，没有父母了，他怎么生活呢？假如未来的人不用自己的身体造孩子了，他的精神又往何处寄托呢？假如真有这样的事情发生，我可以安慰这些未来的人：孩子们，你们的事业 --- 科学与艺术，也是人造出来的。这就是说，你们虽不是父母的儿女，但还是牛顿、爱因斯坦和莎士比亚的儿女，你们要把人类的事业发扬光大 --- 去做这些事情罢。这世界上还有更坏的情况，那就是你的生活与这些前辈的事业全不接轨，去感谢上帝罢，这样的事没有发生在你们的身上。    
+
+#### 2026-12-07
+「有与无」    
+> 有一种说法是这样的：人在年轻时，心气总是很高的，最后总要向现实投降。我刚刚过了四十四生日，在这个年龄上给自己做结论似乎还为时过早。但我总觉得，我这一生绝不会向虚无投降，我会一直战斗到死。       
+
+![Screenshot 2026-12-09 at 1.59.22 AM.png](https://oweqian.oss-cn-hangzhou.aliyuncs.com/notes/2026/12/2026-12-07-32b2dede-8cd5-4ba8-922e-ecacad0dbaa2-7e6d003cba0e53e77badb34c469ad8c128da5aac6f156aebad60ba23384d624c.png)
+
 #### 2026-12-06
 最具代表性的出道曲...感受到一股莫名的力量 💪🏻...      
 <iframe width="100%" height="560" src="https://www.youtube.com/embed/0k2Zzkw_-0I?si=B07KNvP345GKUnAk" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
