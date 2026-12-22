@@ -17,6 +17,12 @@ aliases: ["/timeline/"]
 ## 2026
 
 ### 2026-12
+#### 2026-12-21
+「我这就去睡」   
+
+
+![0.jpeg](https://oweqian.oss-cn-hangzhou.aliyuncs.com/notes/2026/12/2026-12-21-af2fa1d5-acde-4717-abea-fbefc1a11036-91fa9c3a4e9bbdafa9eccd6c0658c27d9cee78d6696d5195e907dd649b099b27.jpg)
+
 #### 2026-12-20
 🤔 《关于小王同学的使用说明书》     
 本说明书只阐述一件事：为什么小王同学对之前那些异性那么好，对小高同学显得异常冷淡，有点事儿就要散伙，闹着回高老庄儿。         
