@@ -17,6 +17,11 @@ aliases: ["/timeline/"]
 ## 2026
 
 ### 2026-12
+#### 2026-12-25
+第一次看只记得「你是无限的」这句话，第二次看明白了为什么 1900 选择不下船。   
+
+![a146cd02-2150-481a-8b56-129717d287e1.webp](https://oweqian.oss-cn-hangzhou.aliyuncs.com/notes/2026/12/2026-12-25-c07727f0-c1c1-4e87-bbf2-4982f49c665c-285bd17c0dfff9580a7ad082fed65f9e06b2cadc1b5530eb6cc90efdc9e14756.webp)
+
 #### 2026-12-21
 「我这就去睡」   
 
