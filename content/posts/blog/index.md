@@ -18,10 +18,22 @@ aliases: ["/timeline/"]
 
 ### 2026-12
 #### 2026-12-25
-第一次看只记得「你是无限的」这句话，第二次看明白了为什么 1900 选择不下船。   
+第一次看只记得「你是无限的」这句话，第二次看明白了为什么 1900 选择不下船。    
 
 ![a146cd02-2150-481a-8b56-129717d287e1.webp](https://oweqian.oss-cn-hangzhou.aliyuncs.com/notes/2026/12/2026-12-25-c07727f0-c1c1-4e87-bbf2-4982f49c665c-285bd17c0dfff9580a7ad082fed65f9e06b2cadc1b5530eb6cc90efdc9e14756.webp)
 
+#### 2026-12-24
+😍 水原希子这身材真是绝了。    
+
+<iframe width="100%" height="560" src="https://www.youtube.com/embed/qFLhGq0060w?si=kMkkU8YDA9T524tq" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+#### 2026-12-23
+🤔 得好好想想。   
+
+![Screenshot 2026-12-25 at 6.31.43 AM.png](https://oweqian.oss-cn-hangzhou.aliyuncs.com/notes/2026/12/2026-12-23-17215ae0-d195-4174-871d-591bc54ac709-ddc0bffdfc9b356198d4028475743f1c00bc6fce3ab971a31fe0a963d9c02e56.png)
+#### 2026-12-22
+读 《人与驴的新寓言》--- 王小波有感：     
+ 
+做一个有点文化修养，有点独立思考的能力，并且对自己的生活负责任，同时对别人的事少起点哄的人！！！      
 #### 2026-12-21
 「我这就去睡」   
 
